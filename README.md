@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=700&lines=%3E_+Full+Stack+Engineer+Intern+%40+VeloxCore;%3E_+MERN+%26+Next.js+Developer;%3E_+TypeScript+%2B+Angular+%2B+.NET+Core;%3E_+Flutter+Mobile+App+Developer;%3E_+5+Hackathon+Wins+%C2%B7+%24250%2B+Won;%3E_+11+Projects+%C2%B7+3+Live+Client+Products)](https://nitrajsinh-solanki.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=700&lines=%3E_+Full+Stack+Engineer+Intern+%40+VeloxCore;%3E_+MERN+%26+Next.js+Developer;%3E_+TypeScript+%2B+Angular+%2B+.NET+Core;%3E_+Flutter+Mobile+App+Developer;%3E_+5+Hackathon+Wins+%C2%B7+%24250%2B+Won;%3E_+11+Projects+%C2%B7+3+Live+Client+Products)](https://www.nitrajsinh-solanki.in)
 
 </div>
 
@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<a href="https://nitrajsinh-solanki.vercel.app">
+<a href="https://www.nitrajsinh-solanki.in">
   <img src="https://img.shields.io/badge/🌐%20Portfolio-nitrajsinh--solanki.vercel.app-5EEAD4?style=for-the-badge&logoColor=white"/>
 </a>
 
@@ -41,7 +41,7 @@
 ```typescript
 const nitrajsinh = {
   name        : "Solanki Nitrajsinh Rajusinh",
-  portfolio   : "https://nitrajsinh-solanki.vercel.app",
+  portfolio   : "https://www.nitrajsinh-solanki.in",
   education   : "B.E. Computer Engineering — GEC Patan (GTU) · 7.90 CGPA · Graduating May 2026",
   currentRole : "Full Stack Engineer Intern @ VeloxCore Private Limited",
   internStack : ".NET (ASP.NET Core) + Angular + C# + SQL Server",
@@ -389,7 +389,7 @@ $250+ Hackathon Prizes      →  5 wins across StackUp platform
 
 <br/>
 
-<a href="https://nitrajsinh-solanki.vercel.app">
+<a href="https://www.nitrajsinh-solanki.in">
   <img src="https://img.shields.io/badge/View%20Full%20Portfolio%20→-nitrajsinh--solanki.vercel.app-5EEAD4?style=for-the-badge"/>
 </a>
 
@@ -398,5 +398,5 @@ $250+ Hackathon Prizes      →  5 wins across StackUp platform
 ---
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5EEAD4,50:1A2B42,100:070B14&height=130&section=footer&text=nrsolanki2005%40gmail.com%20%20%C2%B7%20%20nitrajsinh-solanki.vercel.app&fontSize=14&fontColor=E2DDD5&fontAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5EEAD4,50:1A2B42,100:070B14&height=130&section=footer&text=nrsolanki2005%40gmail.com%20%20%C2%B7%20%20www.nitrajsinh-solanki.in&fontSize=14&fontColor=E2DDD5&fontAlignY=65&animation=fadeIn"/>
 </div>
